@@ -14,6 +14,5 @@ Evergreen Inventory is a fantasy-themed Android app for managing items and craft
 I improved the crafting system to check ingredient quantities before crafting a potion. If the player does not have enough ingredients, their inventory stays the same.
 
 - [Download the algorithms enhancement](TheiInventoryApp_Milestone3.zip)
-- [Download the algorithms narrative](Milestone Three.docx)
-
+- [Download the algorithms narrative](evergreen-algorithms-narrative.docx)
   
